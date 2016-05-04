@@ -1,5 +1,3 @@
-# Creating Sungear Files
-
 1. [Sungear Data File](#sungear-data-file)
 2. [Gene/Case Definition File](#genecase-definition-file)
 3. [Group Definition File](#group-definition-file)
