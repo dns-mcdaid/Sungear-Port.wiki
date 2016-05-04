@@ -1,3 +1,5 @@
+# Usage
+
 1. [Interacting with Sungear](#interacting-with-sungear)
 2. [Control Dialog](#control-dialog)
 3. [Genes Dialog](#genes-dialog)
