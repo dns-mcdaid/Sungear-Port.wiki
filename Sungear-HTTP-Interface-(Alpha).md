@@ -1,5 +1,3 @@
-## Sungear HTTP Interface
-
 __This section is under construction, we plan to offer results in JSON format.__
 
 Sungear can both receive information from and send information to web-based applications. This information is in the form of name-value paris (NVPs) that are passed to and from Sungear.
